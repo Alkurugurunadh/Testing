@@ -17,7 +17,7 @@ Production
 DevOps -> Combination of tools
 AWS    -> Combination of services
 
-
+Deployment -> Deploy the packages in different servers
 
 # Topics:
 
